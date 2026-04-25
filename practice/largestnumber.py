@@ -16,3 +16,9 @@
 #     return list(set(lst))
 
 # print(remove_duplicates([1 ,2,2,3,3,4,4]))
+
+
+
+class A:
+    def __init__(self):
+        print("Constructor")
